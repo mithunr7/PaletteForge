@@ -4,7 +4,7 @@
 
 PaletteForge AI is a next-generation creative system that generates world-class, designer-grade color palettes. It bridges the gap between high-level brand ideas and exact, developer-ready color parameters, ensuring your color choices are rooted in semantic meaning and psychological resonance.
 
-![PaletteForge AI](https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop) *(Placeholder Image)*
+![PaletteForge AI](https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop) 
 
 ## Key Features
 
@@ -60,5 +60,3 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ## About the Author
 
 Built by **Mithun R** - Lead Digital Designer & Developer.
-
-*Built for Digital Heroes | [digitalheroesco.com](https://digitalheroesco.com)*

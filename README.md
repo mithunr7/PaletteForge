@@ -1,8 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PaletteForge AI
+
+> **Re-architecting Color Aesthetics for Creative Directors**
+
+PaletteForge AI is a next-generation creative system that generates world-class, designer-grade color palettes. It bridges the gap between high-level brand ideas and exact, developer-ready color parameters, ensuring your color choices are rooted in semantic meaning and psychological resonance.
+
+![PaletteForge AI](https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=2070&auto=format&fit=crop) *(Placeholder Image)*
+
+## Key Features
+
+- **AI-Powered Generation**: Simply describe your brand, website, or creative concept (e.g., "A luxury automobile brand"), and our engine synthesizes bespoke color combinations.
+- **Premium Variations**: Tailor your results by selecting influences like *Luxury, Cyberpunk, Minimalist, Corporate*, and more.
+- **Deep Psychological Rationale**: Understand *why* a palette works. Get AI-generated explanations on color psychology, branding impact, user perception, and industry relevance.
+- **Advanced Export Modes**: 
+  - Download palettes as **stylized PNG cards**
+  - Export metadata as **Figma-ready JSON**
+  - One-click copy for **Hex codes** or the **entire palette rationale**
+- **Trending Ecosystems**: Browse hand-crafted community favorites and seed standards to jumpstart your inspiration.
+- **Personal Gallery**: Save generated palettes to your local inspiration archive for easy access later.
 
 ## Getting Started
 
-First, run the development server:
+First, install the required dependencies:
+
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+Then, start the development server:
 
 ```bash
 npm run dev
@@ -10,27 +38,27 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js](https://nextjs.org/) (App Router, React 19)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
 
-## Learn More
+## Engine Specifications
 
-To learn more about Next.js, take a look at the following resources:
+- **Contrast Parser**: WCAG AA+ compliant with dynamic luminance scaling.
+- **Palette Hues**: Infinite bespoke semantic combinations, breaking away from basic RGB outputs.
+- **Export Modes**: PNG & JSON structures designed for professional design workflows.
+- **Performance**: Optimized client-side rendering for a Lighthouse 95+ experience.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## About the Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Built by **Mithun R** - Lead Digital Designer & Developer.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Built for Digital Heroes | [digitalheroesco.com](https://digitalheroesco.com)*
